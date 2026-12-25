@@ -1,0 +1,1 @@
+# netology-mqa-2.2-uiautomator
